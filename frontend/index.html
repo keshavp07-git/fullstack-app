@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Docker practice</title></head>
+<body>
+  <h1>Frontend is running</h1>
+  <p id="result">Calling backend...</p>
+  <script>
+    fetch('/api/visits')
+      .then(r => r.text())
+      .then(t => document.getElementById('result').textContent = t);
+  </script>
+</body>
+</html>
